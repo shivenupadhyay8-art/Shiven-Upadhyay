@@ -1,0 +1,73 @@
+/* --- Common styles --- */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.5s, color 0.5s;
+}
+
+/* --- Navbar --- */
+.navbar {
+  width: 100%;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.5s, color 0.5s;
+}
+
+.navbar.light {
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+.navbar.dark {
+  background-color: #222;
+  color: white;
+}
+
+/* --- Card --- */
+.card {
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.5s, color 0.5s;
+  width: 300px;
+  text-align: center;
+}
+
+.card.light {
+  background-color: white;
+  color: #333;
+}
+
+.card.dark {
+  background-color: #333;
+  color: white;
+}
+
+/* --- Button --- */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
